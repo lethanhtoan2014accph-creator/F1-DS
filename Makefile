@@ -13,10 +13,10 @@ ARM_NONE_EABI_PATH	?= $(WONDERFUL_TOOLCHAIN)/toolchain/gcc-arm-none-eabi/bin/
 
 NAME		:= F1Racing3D
 
-GAME_TITLE	:= F1 DS
+GAME_TITLE	:= F1 Racing 3D
 GAME_SUBTITLE	:= Cups, tyres, weather
 GAME_AUTHOR	:= Homebrew
-GAME_ICON	:= F1.bmp
+GAME_ICON	:= icon.gif
 
 # A compile_commands.json file is created if this is set to 1
 COMPDB		:= 0
